@@ -1,0 +1,6 @@
+# Terraform local files and state (state can contain sensitive data)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
